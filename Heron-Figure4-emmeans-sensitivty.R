@@ -7,7 +7,7 @@ library(performance)
 library(DHARMa)
 
 ## Load and clean
-setwd("/Users/nick/Desktop/Heron_project/") ### set to your own working directory 
+setwd("") ### set to your own working directory 
 df <- read.csv('reefcloud-point-summary-MEML_HeronReef_Coral-2026-01-14-filtered.csv')
 
 dfNonInt <- rowSums(df[,18:ncol(df)] %% 1 > 0)
