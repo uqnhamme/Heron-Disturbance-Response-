@@ -6,7 +6,7 @@ library(cowplot)
 library(ggrepel)
 library(patchwork)
 
-setwd("/Users/nick/Desktop/Heron_project/")
+setwd("")
 
 ## Load and clean
 df <- read.csv('reefcloud-point-summary-MEML_HeronReef_Coral-2026-01-14-filtered.csv')
