@@ -1,7 +1,7 @@
 ## Figure 3 Morphotype comparison for peak bleaching event March 2024
 
 library(tidyverse)
-setwd("/Users/nick/Desktop/Heron_project/")
+setwd("/")
 
 ## Load and clean
 df <- read.csv('reefcloud-point-summary-MEML_HeronReef_Coral-2026-01-14-filtered.csv')
