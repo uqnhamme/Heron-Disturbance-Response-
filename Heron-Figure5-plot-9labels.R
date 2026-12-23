@@ -145,7 +145,6 @@ species_data_relativized$survey_event <- factor(species_data_relativized$survey_
 
 survey_order   # print to confirm the 9 distinct events, in order
 
-set.seed(100)
 ## Ordination (Bray-Curtis on sqrt-transformed
 ## relative abundance, k=2)
 bc_dist <- vegdist(sqrt(species_data_relativized[, species_columns]), method = "bray")
@@ -250,7 +249,6 @@ panel_A <- ggplot(nmds_data, aes(x = NMDS1, y = NMDS2, color = geomorphic_zones)
 zone_names_ordered <- c("Leeward Reef Slope North", "Reef Flat",
                         "Windward Reef Slope East", "Windward Reef Slope West")
 
-set.seed(100)
 run_zone_nmds <- function(zone_name) {
   idx <- which(species_data_relativized$geomorphic_zones == zone_name)
   zone_sp <- species_data_relativized[idx, ]
@@ -341,7 +339,6 @@ library(vegan)
 source("https://raw.githubusercontent.com/pmartinezarbizu/pairwiseAdonis/master/pairwiseAdonis/R/pairwise.adonis.R")
 # or: devtools::install_github("pmartinezarbizu/pairwiseAdonis"); library(pairwiseAdonis)
 
-set.seed(100)
 species_data_relativized$geomorphic_zones <- factor(species_data_relativized$geomorphic_zones)
 bc_mat <- as.matrix(bc_dist)
 zone_names <- levels(species_data_relativized$geomorphic_zones)
